@@ -1,0 +1,16 @@
+{
+  "name": "node-github-actions-lab",
+  "version": "1.0.0",
+  "description": "A small Node.js application for learning GitHub Actions CI, build, tests, and runners.",
+  "type": "commonjs",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "build": "node scripts/build.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
